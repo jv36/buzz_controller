@@ -286,8 +286,8 @@
 
     // Switch player function
     function switchPlayer() {
-      const newPlayer = prompt('Enter player number (1-4):', player);
-      if (newPlayer && newPlayer >= 1 && newPlayer <= 4) {
+      const newPlayer = prompt('Enter player number (1-7):', player);
+      if (newPlayer && newPlayer >= 1 && newPlayer <= 7) {
         player = newPlayer;
         localStorage.setItem('player', player);
         playerTitle.textContent = `Buzz! - Player ${player}`;

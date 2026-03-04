@@ -1,7 +1,7 @@
 @echo off
 REM Build script for Windows .exe
 
-echo Building Buzz Controller Windows App...
+echo Building Buzz Controller Server Windows App...
 
 REM Install dependencies if needed
 pip install -r requirements.txt
@@ -14,7 +14,7 @@ if not exist cloudflared.exe (
 )
 
 REM Build with PyInstaller
-pyinstaller --name="BuzzController" ^
+pyinstaller --name="Buzz Controller Server" ^
     --windowed ^
     --onefile ^
     --add-binary "cloudflared.exe;." ^

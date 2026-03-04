@@ -28,6 +28,9 @@ KEY_MAPPING = {
     2: {'big': '2', 'blue': 'a', 'orange': 's', 'green': 'd', 'yellow': 'f'}, # 2, ASDF
     3: {'big': '3', 'blue': 'z', 'orange': 'x', 'green': 'c', 'yellow': 'v'}, # 3, ZXCV
     4: {'big': '4', 'blue': 'u', 'orange': 'i', 'green': 'o', 'yellow': 'p'}, # 4, UIOP
+    5: {'big': '5', 'blue': 't', 'orange': 'y', 'green': 'g', 'yellow': 'h'}, # 5, TYGH
+    6: {'big': '6', 'blue': 'b', 'orange': 'n', 'green': 'j', 'yellow': 'k'}, # 6, BNJK
+    7: {'big': '7', 'blue': 'l', 'orange': 'm', 'green': ',', 'yellow': '.'}, # 7, LM,.
 }
 
 # Global variable to store server URL and session code
@@ -357,7 +360,7 @@ def get_info():
     return jsonify({
         "session_code": SERVER_INFO['session_code'],
         "public_url": SERVER_INFO['public_url'],
-        "players": [1, 2, 3, 4]
+        "players": [1, 2, 3, 4, 5, 6, 7]
     })
 
 

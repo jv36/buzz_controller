@@ -1,7 +1,7 @@
 #!/bin/bash
 # Build script for Mac app
 
-echo "🚀 Building Buzz Controller Mac App..."
+echo "🚀 Building Buzz Controller Server Mac App..."
 
 # Install dependencies if needed
 pip install -r requirements.txt
@@ -17,7 +17,7 @@ if [ ! -f "cloudflared" ]; then
 fi
 
 # Build with PyInstaller
-pyinstaller --name="BuzzController" \
+pyinstaller --name="Buzz Controller Server" \
     --windowed \
     --onefile \
     --add-binary "cloudflared:." \
