@@ -1,4 +1,4 @@
-# Buzz Controller - One App, Multiple Modes
+# Buzz Controller
 
 The `buzz_controller.py` file now includes both GUI and CLI modes in ONE file!
 
